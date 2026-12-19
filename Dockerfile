@@ -4,7 +4,7 @@ WORKDIR /app
 COPY composer.json composer.lock ./
 RUN composer install --no-dev --optimize-autoloader --no-interaction --no-scripts
 
-FROM php:8.5.14-apache-trixie@sha256:52245f6a7419677c7564380cd0ea12910198550b8bf041de9726ab13aabac570
+FROM php:8.5.14-apache-trixie@sha256:4535080739f0af320677326dd3e9be8c2520e1ad2c6a303a69eaded47aa0b311
 
 # Production PHP settings (no error output to visitors), mod_rewrite for .htaccess
 RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
